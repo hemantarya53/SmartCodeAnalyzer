@@ -1,0 +1,2 @@
+Smart Coding Practice Analyzer is an AI-driven coding mentor that reviews programming solutions and provides comprehensive feedback beyond simple pass/fail results. It analyzes code for logical errors, syntax issues, time and space complexity, code quality, and adherence to best practices. The system generates an overall score, highlights mistakes with explanations, and suggests improvements, enabling developers to strengthen their problem-solving and programming skills through continuous practice.
+Deployed- https://smartcodeanalyzer.netlify.app/
