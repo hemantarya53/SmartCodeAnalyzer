@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Code Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🧠 Smart Code Analyzer</h1>
+
+    <p class="subtitle">
+        Analyze your code, detect mistakes and receive quality ratings.
+    </p>
+
+    <select id="language">
+        <option>JavaScript</option>
+        <option>Python</option>
+        <option>C++</option>
+        <option>Java</option>
+    </select>
+
+    <textarea id="code" placeholder="Paste your code here..."></textarea>
+
+    <button onclick="analyzeCode()">
+        Analyze Code
+    </button>
+
+    <div class="result">
+
+        <div class="scoreBox">
+            <h2>Overall Score</h2>
+            <h1 id="score">0/100</h1>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Mistakes</h3>
+                <ul id="mistakes"></ul>
+            </div>
+
+            <div class="card">
+                <h3>Suggestions</h3>
+                <ul id="suggestions"></ul>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
